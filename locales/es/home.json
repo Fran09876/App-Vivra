@@ -1,0 +1,19 @@
+{
+  "greeting": "Hola, {{name}} 👋",
+  "greetingGuest": "Descubre Oaxaca",
+  "searchPlaceholder": "¿Qué quieres vivir hoy?",
+  "recommended": "Experiencias Recomendadas",
+  "popular": "Las Más Populares",
+  "nearby": "Cerca de Ti",
+  "upcoming": "Próximos Eventos",
+  "categories": "Categorías",
+  "exploreMap": "Explorar en Mapa",
+  "aiTitle": "Asistente Vivra",
+  "aiSubtitle": "Tu guía inteligente en Oaxaca",
+  "aiPrompt1": "Tengo solo 2 días",
+  "aiPrompt2": "Viajo con niños",
+  "aiPrompt3": "Busco mezcal artesanal",
+  "aiPrompt4": "Presupuesto: $2000 MXN",
+  "aiPrompt5": "Quiero pueblos mágicos",
+  "pullToRefresh": "Suelta para actualizar"
+}

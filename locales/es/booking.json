@@ -1,0 +1,26 @@
+{
+  "selectDate": "Selecciona una fecha",
+  "selectTime": "Selecciona un horario",
+  "guests": "Personas",
+  "guestsLabel": "¿Cuántas personas?",
+  "summary": "Resumen de reserva",
+  "subtotal": "Subtotal",
+  "taxes": "Impuestos",
+  "total": "Total",
+  "payNow": "Pagar ahora",
+  "confirmBooking": "Confirmar reserva",
+  "success": "¡Reserva confirmada!",
+  "successDesc": "Te esperamos en {{date}}. ¡Prepárate para vivir algo increíble!",
+  "viewBooking": "Ver mi reserva",
+  "cancelBooking": "Cancelar reserva",
+  "cancelConfirm": "¿Confirmar cancelación?",
+  "myBookings": "Mis Reservas",
+  "upcoming": "Próximas",
+  "past": "Pasadas",
+  "cancelled": "Canceladas",
+  "status": {
+    "confirmada": "Confirmada",
+    "cancelada": "Cancelada",
+    "completada": "Completada"
+  }
+}
